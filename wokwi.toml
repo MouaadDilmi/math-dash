@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = 'build/math_dash.uf2'
+elf = 'build/math_dash.elf'
